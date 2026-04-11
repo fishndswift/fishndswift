@@ -1,5 +1,5 @@
 ## ──.✦  https://fishndswift.straw.page  .✦ ݁˖  ⊹ ࣪ ˖ ← to get to know me
-## ゛https://www.instagram.com/swiftounet/ ˎˊ˗ ← my art insta :)
+## ゛https://www.instagram.com/swiftounet/ ˎˊ˗ ← my art insta (˶ˆᗜˆ˵)
 <!--
 **Swiftounet/Swiftounet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
